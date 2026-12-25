@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Home, Users, Briefcase, MessageSquare, Bell, Search, UserCircle, Grid, Github } from 'lucide-react';
+import { Home, Users, Briefcase, MessageSquare, Bell, Search, UserCircle, Grid } from 'lucide-react';
+import { Github } from './BrandIcons';
 import { CURRENT_USER } from '../constants';
 import { useToast } from './Toast';
 
